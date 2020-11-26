@@ -6,4 +6,4 @@
 * [**Functional Documentation**](https://github.com/Matt-Bolton-EBRD/GitHub-template/wiki/Functional-documentation)<br>
 * [**Deployment Documentation**](https://github.com/Matt-Bolton-EBRD/GitHub-template/wiki/Deployment-Documentation)
 * [**Development Environment Documentation**](https://github.com/Matt-Bolton-EBRD/GitHub-template/wiki/Development-Environment-Documentation)
-[**Source Code**] (https://github.com/Matt-Bolton-EBRD/GitHub-template)
+[**Source Code**](https://github.com/Matt-Bolton-EBRD/GitHub-template)
